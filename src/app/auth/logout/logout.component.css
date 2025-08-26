@@ -1,0 +1,35 @@
+/* Navbar styling */
+.navbar {
+    background-color: #f8f9fa;
+    padding: 10px 0;
+}
+
+/* Brand logo styling */
+.navbar-brand {
+    font-weight: lighter;
+    font-size: 1.5rem;
+    color: rgb(100, 86, 86);
+}
+
+/* Menu items styling */
+.navbar-nav .nav-item {
+    margin-right: 15px;
+}
+
+/* Logout link styling */
+.nav-link {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s, cursor 0.3s; /* Add cursor transition */
+    cursor: pointer; /* Set default cursor to pointer */
+}
+
+.nav-link:hover {
+    color: #0056b3;
+    cursor: pointer; /* Change cursor to hand on hover */
+}
+
+/* Move logout button to the right */
+.navbar-nav {
+    margin-left: auto;
+}

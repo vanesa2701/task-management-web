@@ -1,0 +1,45 @@
+<div class="container mt-4">
+  <h1 class="mb-4 text-center">Project List</h1>
+  <div class="form-group mb-4">
+    <input
+      type="text"
+      class="form-control"
+      placeholder="Search by title"
+      [(ngModel)]="searchTerm"
+      (input)="onSearch()"
+    />
+  </div>
+  <div *ngIf="projects.length === 0" class="alert alert-info text-center">
+    No projects available.
+  </div>
+  <div class="card-deck">
+    <div class="card mb-4" *ngFor="let project of projects">
+      <div class="card-header bg-primary text-white">
+        <h3 class="card-title">{{ project.title }}</h3>
+      </div>
+      <div class="card-body">
+        <p class="card-text">{{ project.description }}</p>
+        <button
+          class="btn btn-secondary mr-2"
+          (click)="viewDetails(project.id)"
+        >
+          Details
+        </button>
+        <button
+          class="btn btn-secondary mr-2"
+          (click)="editProject(project.id)"
+        >
+          Edit
+        </button>
+        <button class="btn btn-danger" (click)="deleteProject(project.id)">
+          Delete
+        </button>
+      </div>
+    </div>
+  </div>
+  <div class="text-center">
+    <button class="btn btn-primary" (click)="addProject()">
+      Add New Project
+    </button>
+  </div>
+</div>
